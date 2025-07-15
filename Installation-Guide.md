@@ -56,7 +56,7 @@ With the script in place, you can now run it to set up your environment.
   * Execute the script using the `bash` command. You'll need to use `sudo` to grant the script the necessary administrative permissions to install software.
 
     ```bash
-    sudo bash installation.sh
+    sudo bash installation.sh /var/www/nanospace
     ```
 
   * You will be prompted to enter your RCS password again to authorize the `sudo` command.
